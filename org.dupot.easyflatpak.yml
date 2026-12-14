@@ -33,8 +33,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/imikado/dupotEasyFlatpak
-        tag: 4.10.1
-        commit: 7097d5a881111cec04f765374726dfd9476286a7
+        tag: 4.12.0
+        commit: dbb3cbd7e21d62f685087521b45d97d46a0e508b
 
       - type: script
         dest-filename: dupot_easy_flatpak.sh
